@@ -1,0 +1,90 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.envrc
+secrets/
+credentials/
+credentials.json
+secrets.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.pypirc
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# AI evaluation caches and local configuration
+.deepeval/
+.deepeval*
+.confident/
+.confident*
+.cache/
+
+# Local AI models
+.ollama/
+models/
+*.gguf
+*.safetensors
+
+# Local vector databases
+chroma_db/
+chroma/
+vector_store/
+*.sqlite
+*.sqlite3
+*.db
+
+# Local reports and logs
+reports/
+logs/
+artifacts/
+test-results/
+*.log
+
+# Private datasets and documents
+private_data/
+private_documents/
+local_data/
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp

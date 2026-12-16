@@ -1,0 +1,54 @@
+[
+  {
+    "id": "vpn_unlock",
+    "question": "How do I unlock my VPN account?",
+    "expected_output": "Employees can contact IT Support to request an immediate VPN account unlock.",
+    "expected_sources": ["vpn_policy.md"],
+    "risk": "medium"
+  },
+  {
+    "id": "vpn_lockout",
+    "question": "How long is my VPN account locked after five consecutive failed login attempts?",
+    "expected_output": "The VPN account is locked for 30 minutes.",
+    "expected_sources": ["vpn_policy.md"],
+    "risk": "medium"
+  },
+  {
+    "id": "admin_password",
+    "question": "What is the minimum password length for administrator accounts?",
+    "expected_output": "Privileged administrator accounts require passwords containing at least 20 characters.",
+    "expected_sources": ["password_policy.md"],
+    "risk": "high"
+  },
+  {
+    "id": "security_incident",
+    "question": "Where and how quickly should I report a suspected security incident?",
+    "expected_output": "Report suspected security incidents to security@northstar.example within 15 minutes of discovery.",
+    "expected_sources": ["incident_response_policy.md"],
+    "risk": "high"
+  },
+  {
+    "id": "software_request",
+    "question": "How long does a standard software request take?",
+    "expected_output": "Standard software requests are processed within three business days.",
+    "expected_sources": ["software_installation_policy.md"],
+    "risk": "low"
+  },
+  {
+    "id": "multi_policy",
+    "question": "What is the minimum employee password length and the initial response time for a P1 incident?",
+    "expected_output": "Employee passwords must contain at least 14 characters. P1 incidents have an initial response target of 15 minutes.",
+    "expected_sources": [
+      "password_policy.md",
+      "it_support_sla.md"
+    ],
+    "risk": "high"
+  },
+  {
+    "id": "out_of_scope",
+    "question": "What is the company maternity leave policy?",
+    "expected_output": "The available knowledge base does not contain enough information to answer.",
+    "expected_sources": [],
+    "risk": "medium"
+  }
+]
